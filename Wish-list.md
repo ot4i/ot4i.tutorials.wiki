@@ -1,11 +1,12 @@
 The following is a list of tutorials that we feel would be valuable to have.  Those that are already in progresses are annotated as such.  
 
 *    Integration Services (SOAP/HTTP inputs)  
-    In progress by [rado](https://github.com/rado932)
+    In progress by [rado](https://github.com/rado932) and [cathyyoung](https://github.com/cathyyoung)  
 
 *    Applications  
 
 *    Libraries  
+    Complete. by [rado](https://github.com/rado932) and [cathyyoung](https://github.com/cathyyoung)  
 
 *    Shared Libraries  
 
