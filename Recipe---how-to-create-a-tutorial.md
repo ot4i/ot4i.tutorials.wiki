@@ -43,7 +43,7 @@ For example:
 
 ## Next steps
 [Draft]  
-1. [Create new repository - or get someone with access to do so - on ot4i with your tutorial HTML pages and PI file.]
+1. [Create new repository - or get someone with access to do so - on ot4i with your tutorial HTML pages and PI file.]  
 2. Update repo_metadata.json by creating a fork of ot4i.github.io, making your changes to include your tutorial, and then issuing a pull request.
 
 #### Notes
