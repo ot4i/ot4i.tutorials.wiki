@@ -40,7 +40,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
     In progress by [rado](https://github.com/rado932)  
 
 *    HTTP input to drive a message flow  
-    In progress by [rado](https://github.com/rado932)  
+     Complete. by [ben](https://github.com/bthomps)
 
 *    File input to drive a message flow   
     In progress by [rado](https://github.com/rado932)  
