@@ -4,6 +4,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
     Complete. by [rado](https://github.com/rado932) and [cathyyoung](https://github.com/cathyyoung)  
 
 *    Applications  
+    In progress by [rado](https://github.com/rado932) 
 
 *    Libraries   
 
