@@ -9,6 +9,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    Libraries   
 
 *    Shared Libraries  
+    In progress by [rado](https://github.com/rado932) 
 
 *    Large Messages  
     Complete. by [rado](https://github.com/rado932) and [cathyyoung](https://github.com/cathyyoung) 
