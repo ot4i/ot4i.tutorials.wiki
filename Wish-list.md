@@ -81,14 +81,22 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    Batch processing  
 
 *    CSV (Comma Separated Value) message model  
+    In progress by [steve](https://github.com/smhdfdl)  
+
+*    EDIFACT message model
+    In progress by [steve](https://github.com/smhdfdl)  
 
 *    HL7 message model  
+    In progress by [steve](https://github.com/smhdfdl)  
 
 *    ISO8583 message model  
+    In progress by [steve](https://github.com/smhdfdl)  
 
 *    TLog message model  
+    In progress by [steve](https://github.com/smhdfdl)  
 
 *    COBOL copybook generated message models  
+    In progress by [steve](https://github.com/smhdfdl)  
 
 *    Using graphical data maps with databases  
 
