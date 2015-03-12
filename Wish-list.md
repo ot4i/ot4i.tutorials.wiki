@@ -83,7 +83,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    CSV (Comma Separated Value) message model  
     In progress by [steve](https://github.com/smhdfdl)  
 
-*    EDIFACT message model
+*    EDIFACT message model  
     In progress by [steve](https://github.com/smhdfdl)  
 
 *    HL7 message model  
