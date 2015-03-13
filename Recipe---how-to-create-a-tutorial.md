@@ -57,3 +57,8 @@ In the `section`, `steps`, and `substeps` text, you can insert images that are h
 `<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/sendMessage.png' alt='Send message' />`
 * View path icon: ![View path](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/viewPath.png)  
 `<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/viewPath.png' alt='View path' />`
+
+* Change perspective icon: ![Change perspective](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/changePerspective.png)  
+`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/changePerspective.png' alt='Change perspective' />`
+* DFDL test 'play' icon: ![DFDL test play](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png)  
+`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
