@@ -61,3 +61,5 @@ In the `section`, `steps`, and `substeps` text, you can insert images that are h
 `<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/changePerspective.png' alt='Change perspective' />`
 * DFDL test 'play' icon: ![DFDL test play](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png)  
 `<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
+* DFDL inherited property icon: ![DFDL test play](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlInheritedProperty.png)  
+`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
