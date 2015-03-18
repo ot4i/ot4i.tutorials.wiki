@@ -54,18 +54,18 @@ There are three major syntax gotchas to watch out for when editing JSON content!
 
 1. The last item in a list must **not** have a trailing comma. This is a fatal validation error. This is easy to get wrong when copying/pasting/removing sections or objects in a list.
 
-   `"topicList":`
-         `[`
-           `{`
-             `"title":"Transformation using Java"`
-           `}`**,**
-           `{`
-             `"title":"Working with files"`
-           `}`**,**
-           `{`
-             `"title":"Splitting a large message"`
-           `}`
-         `]`
+   `"topicList":`  
+         `[`  
+           `{`  
+             `"title":"Transformation using Java"`  
+           `}`**,**  
+           `{`  
+             `"title":"Working with files"`  
+           `}`**,**  
+           `{`  
+             `"title":"Splitting a large message"`  
+           `}`  
+         `]`  
 
 2. JSON strings use double quote marks `"` as delimiters. That means you cannot use unescaped double quote marks *within* the strings. This will mostly affect you if you want to include HTML in the instructions - e.g. images or `span` elements with CSS classes. See the examples further down the page - attributes are quoted with single quote marks. You could also use an escaped double quote mark `\"`
 
