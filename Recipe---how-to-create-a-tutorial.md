@@ -46,7 +46,9 @@ For example:
 1. [Create new repository - or get someone with access to do so - on ot4i with your tutorial HTML pages and PI file.]  
 2. Update repo_metadata.json by creating a fork of ot4i.github.io, making your changes to include your tutorial, and then issuing a pull request.
 
-#### Notes
+## Notes
+
+### Images
 
 In the `section`, `steps`, and `substeps` text, you can insert images that are hosted on ot4i. For example:
 * Start Flow exerciser icon: ![Start Flow exerciser](http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png)  
@@ -63,3 +65,54 @@ In the `section`, `steps`, and `substeps` text, you can insert images that are h
 `<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
 * DFDL inherited property icon: ![DFDL test play](http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png)  
 `<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
+
+### CSS classes
+
+some styles are the same, but marking content semantically gives forward flexibility
+
+Use CSS classes to highlight or mark pieces of inline text in the tutorial instructions. The following CSS classes have been defined and align with the styles used in IBM Knowledge Center documentation:
+
+For all user interface controls: `.uicontrol { font-weight: bold; }`  
+`Click <span class="uicontrol">View details</span>`
+
+For library names: `.library { font-weight: bold; }`  
+`Open the <span class="library">EDIFACT</span> library`
+
+For project names: `.project { font-weight: bold; }`  
+`The <span class="project">Large Messaging</span> project is imported into your workspace.`
+
+For application names: `.application { font-weight: bold; }`  
+`Deploy the <span class="application">HTTP Input</span> application to the integration server.`
+
+For library names: `.library { font-weight: bold; }`  
+`Open the <span class="library">EDIFACT</span> library
+
+For a file name or directory path: `.filepath { font-family: monospace, monospace; }`  
+`Create the input directory <span class="filepath">C:\temp_in</span>`
+
+For command names: `.cmdname { font-weight: bold; font-family: monospace, monospace; }`  
+`You can stop the integration node by using the command <span class="cmdname">mqsistop</span>.`
+
+For a parameter option: `.option { font-family: monospace, monospace; }`  
+`Set this property to <span class="option">Whole File</span>`
+
+For a key word: `.kwd { font-weight: bold; }`  
+`The input message is split into multiple <span class="kwd">records</span>`
+
+For a variable: `.varname { font-style : italic;}`  
+`<span class="varname">ToolkitWorkspace</span>/LargeMessaging/LargeMessaging.xml` where <span class="varname">ToolkitWorkspace</span> is the local path to your Integration Toolkit workspace.
+
+For a parameter name: `.parmname { font-weight: bold; font-family: monospace, monospace; white-space: nowrap; }`  
+`Ensure that <span class="parmname">Input directory</span> is set`
+
+For code samples: `code { font-family: monospace, monospace; }`  
+`The name of the repeating element is set by the following declaration: <code>final String REPEATING_ELEMENT = "SaleList";</code>`
+
+For anything the user has to type in: `.userinput { font-family: monospace, monospace; }`  
+`Type <span class="userinput">exit</span> and press Enter.`
+
+For message text produced by the application: `.msgph { font-family: monospace, monospace; }`  
+`The following message is shown: <span class="msgph">BIP8071I: Successful command completion</span>`
+
+General computer output or response to a command or situation: `.systemoutput { font-family: monospace, monospace; }`  
+`If the operation fails, the system shows: <span class="systemoutput">Server busy</span>.`
