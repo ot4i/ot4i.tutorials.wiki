@@ -49,17 +49,17 @@ For example:
 #### Notes
 
 In the `section`, `steps`, and `substeps` text, you can insert images that are hosted on ot4i. For example:
-* Start Flow exerciser icon: ![Start Flow exerciser](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/startFlowExerciser.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/startFlowExerciser.png' alt='Start Flow exerciser' />`  
-* Return flow to edit mode icon: ![Return flow to edit mode](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/stopFlowExerciser.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/stopFlowExerciser.png' alt='Return flow to edit mode' />`
-* Send Message icon: ![Send message](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/sendMessage.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/sendMessage.png' alt='Send message' />`
-* View path icon: ![View path](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/viewPath.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/viewPath.png' alt='View path' />`
-* Change perspective icon: ![Change perspective](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/changePerspective.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/changePerspective.png' alt='Change perspective' />`
-* DFDL test 'play' icon: ![DFDL test play](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
-* DFDL inherited property icon: ![DFDL test play](http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlInheritedProperty.png)  
-`<img src='http://ot4i.github.io/ot4i.tutorials/dist/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
+* Start Flow exerciser icon: ![Start Flow exerciser](http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png' alt='Start Flow exerciser' />`  
+* Return flow to edit mode icon: ![Return flow to edit mode](http://ot4i.github.io/iib-tutorials/images/icons/iib/stopFlowExerciser.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/stopFlowExerciser.png' alt='Return flow to edit mode' />`
+* Send Message icon: ![Send message](http://ot4i.github.io/iib-tutorials/images/icons/iib/sendMessage.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/sendMessage.png' alt='Send message' />`
+* View path icon: ![View path](http://ot4i.github.io/iib-tutorials/images/icons/iib/viewPath.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/viewPath.png' alt='View path' />`
+* Change perspective icon: ![Change perspective](http://ot4i.github.io/iib-tutorials/images/icons/iib/changePerspective.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/changePerspective.png' alt='Change perspective' />`
+* DFDL test 'play' icon: ![DFDL test play](http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
+* DFDL inherited property icon: ![DFDL test play](http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png)  
+`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
