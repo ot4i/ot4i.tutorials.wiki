@@ -58,13 +58,13 @@ There are three major syntax gotchas to watch out for when editing JSON content!
          `[`  
            `{`  
              `"title":"Transformation using Java"`  
-           `}`**,**  
+           `},  # comma`
            `{`  
              `"title":"Working with files"`  
-           `}`**,**  
+           `}, # comma`  
            `{`  
              `"title":"Splitting a large message"`  
-           `}`  
+           `}  # no comma`  
          `]`  
 
 2. JSON strings use double quote marks `"` as delimiters. That means you cannot use unescaped double quote marks *within* the strings. This will mostly affect you if you want to include HTML in the instructions - e.g. images or `span` elements with CSS classes. See the examples further down the page - attributes are quoted with single quote marks. You could also use an escaped double quote mark `\"`
