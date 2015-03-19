@@ -51,8 +51,8 @@ Use CSS classes to highlight or mark pieces of inline text in the tutorial instr
 
 The following CSS classes have been defined and align with the styles used in IBM Knowledge Center documentation:
 
-For all user interface controls: `.uicontrol { font-weight: bold; }`  
-`Click <span class='uicontrol'>View details</span>`
+For all user interface controls (use this to mark up the names of buttons, icons, entry fields, menu items, tab names, radio buttons, check boxes, items in drop-down menu, etc.): `.uicontrol { font-weight: bold; }`  
+`Click <span class='uicontrol'>View details</span>`  
 
 For library names: `.library { font-weight: bold; }`  
 `Open the <span class='library'>EDIFACT</span> library`
