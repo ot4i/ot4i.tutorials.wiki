@@ -63,9 +63,6 @@ For project names: `.project { font-weight: bold; }`
 For application names: `.application { font-weight: bold; }`  
 `Deploy the <span class='application'>HTTP Input</span> application to the integration server.`
 
-For library names: `.library { font-weight: bold; }`  
-`Open the <span class='library'>EDIFACT</span> library
-
 For a file name or directory path: `.filepath { font-family: monospace, monospace; }`  
 `Create the input directory <span class='filepath'>C:\temp_in</span>`
 
@@ -74,9 +71,6 @@ For command names: `.cmdname { font-weight: bold; font-family: monospace, monosp
 
 For a parameter option: `.option { font-family: monospace, monospace; }`  
 `Set this property to <span class='option'>Whole File</span>`
-
-For a key word: `.kwd { font-weight: bold; }`  
-`The input message is split into multiple <span class='kwd'>records</span>`
 
 For a variable: `.varname { font-style : italic;}`  
 `<span class='varname'>ToolkitWorkspace</span>/LargeMessaging/LargeMessaging.xml` where <span class='varname'>ToolkitWorkspace</span> is the local path to your Integration Toolkit workspace.
@@ -93,8 +87,6 @@ For anything the user has to type in: `.userinput { font-family: monospace, mono
 For message text produced by the application: `.msgph { font-family: monospace, monospace; }`  
 `The following message is shown: <span class='msgph'>BIP8071I: Successful command completion</span>`
 
-General computer output or response to a command or situation: `.systemoutput { font-family: monospace, monospace; }`  
-`If the operation fails, the system shows: <span class='systemoutput'>Server busy</span>.`
 
 ## Manual process using Harp
 
