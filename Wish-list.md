@@ -101,5 +101,6 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    Using graphical data maps with databases  
 
 *    Using workload management policies to control performance  
+    In progress by [rado](https://github.com/rado932) 
 
 *    Using Data Analysis tools
