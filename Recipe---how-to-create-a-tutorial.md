@@ -97,11 +97,11 @@ For message text produced by the application: `.msgph { font-family: monospace, 
 `> npm install -g harp`
 
 ### Create a fork
-1. Create your own fork of the [ot4i.tutorials](https://github.com/ot4i/ot4i.tutorials) repository to work from. This contains the src directory where the Harp templates live.
+1. Create your own fork of the [iib-tutorials](https://github.com/ot4i/iib-tutorials) repository to work from. This contains the src directory where the Harp templates live.
 2. Clone the fork to your local machine.
 
 ### Run Harp
-1. Open a command window within the src directory and type the following (you can change the port by specifying `-port xxxx`):  
+1. Open a command window within the src/tutorials directory and type the following (you can change the port by specifying `-port xxxx`):  
 `> harp server`  
 You should see the following text:  
     `------------`    
