@@ -104,3 +104,5 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
     In progress by [rado](https://github.com/rado932) 
 
 *    Using Data Analysis tools
+
+*    REST APIs
