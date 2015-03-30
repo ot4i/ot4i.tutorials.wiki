@@ -63,7 +63,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 
 *    Using .NETCompute node in a message flow  
 
-*    TCPIP input to drive a message flow  
+*    TCPIP input to drive a message flow  [Eugene] (https://github.com/ekharlamov)
 
 *    MQTT publish and subscribe  
     In progress by [hosie](https://github.com/hosie)  
@@ -106,3 +106,5 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    Using Data Analysis tools
 
 *    REST APIs
+
+*    Pattern authoring and management [Eugene] (https://github.com/ekharlamov)
