@@ -34,13 +34,13 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
     In progress by [rado](https://github.com/rado932)  
 
 *    MQ input to drive a message flow  
-    In progress by [rado](https://github.com/rado932)  
+    In progress by [rado](https://github.com/rado932) and Platforms Lid
 
 *    MQ output from a message flow  
-    In progress by [rado](https://github.com/rado932)  
+    In progress by [rado](https://github.com/rado932) and Platforms Lid
 
 *    Using MQGet node in a message flow  
-    In progress by [rado](https://github.com/rado932)  
+    In progress by [rado](https://github.com/rado932) and Platforms Lid
 
 *    HTTP input to drive a message flow  
      Complete. by [ben](https://github.com/bthomps)
