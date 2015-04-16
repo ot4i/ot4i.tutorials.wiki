@@ -108,3 +108,5 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    REST APIs
 
 *    Pattern authoring and management [Eugene] (https://github.com/ekharlamov)
+
+*   Integrate Cloud Apps with  On-premise IIB using Secure Connection Channel of Cloud Integration Service [[amar](https://github.com/amarIBM)]
