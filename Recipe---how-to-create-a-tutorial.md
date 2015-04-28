@@ -31,19 +31,19 @@ There are three major syntax gotchas to watch out for when editing JSON content!
 
 In the `section`, `steps`, and `substeps` text, you can insert images that are hosted on ot4i. For example:
 * Start Flow exerciser icon: ![Start Flow exerciser](http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png' alt='Start Flow exerciser' />`  
+`<span class='icon'>Start Flow exerciser</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/startFlowExerciser.png' alt='Start Flow exerciser' />`  
 * Return flow to edit mode icon: ![Return flow to edit mode](http://ot4i.github.io/iib-tutorials/images/icons/iib/stopFlowExerciser.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/stopFlowExerciser.png' alt='Return flow to edit mode' />`
+`<span class='icon'>Return flow to edit mode</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/stopFlowExerciser.png' alt='Return flow to edit mode' />`
 * Send Message icon: ![Send message](http://ot4i.github.io/iib-tutorials/images/icons/iib/sendMessage.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/sendMessage.png' alt='Send message' />`
+`<span class='icon'>Send Message</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/sendMessage.png' alt='Send message' />`
 * View path icon: ![View path](http://ot4i.github.io/iib-tutorials/images/icons/iib/viewPath.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/viewPath.png' alt='View path' />`
+`<span class='icon'>View path</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/viewPath.png' alt='View path' />`
 * Change perspective icon: ![Change perspective](http://ot4i.github.io/iib-tutorials/images/icons/iib/changePerspective.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/changePerspective.png' alt='Change perspective' />`
+`<span class='icon'>Change perspective</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/changePerspective.png' alt='Change perspective' />`
 * DFDL test 'play' icon: ![DFDL test play](http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
+`<span class='icon'>DFDL test</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlTestPlay.png' alt='DFDL test play' />`
 * DFDL inherited property icon: ![DFDL test play](http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png)  
-`<img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
+`<span class='icon'>DFDL inherited property</span> icon <img src='http://ot4i.github.io/iib-tutorials/images/icons/iib/dfdlInheritedProperty.png' alt='DFDL inherited property' />`
 
 ### CSS classes
 
@@ -63,11 +63,20 @@ For project names: `.project { font-weight: bold; }`
 For application names: `.application { font-weight: bold; }`  
 `Deploy the <span class='application'>HTTP Input</span> application to the integration server.`
 
+For message flow names: `.msgflow { font-weight: bold; }`  
+`Open the <span class='msgflow'>TCPIPProvider.msgflow</span> message flow.`
+
+For other IIB resources: `.resource { font-weight: bold; }`  
+`This points to a configurable service <span class='resource'>TCPIPTutorialServerCF</span>.`
+
 For a file name or directory path: `.filepath { font-family: monospace, monospace; }`  
-`Create the input directory <span class='filepath'>C:\temp_in</span>`
+`Create the input directory <span class='filepath'>C:\\temp_in</span>`
 
 For command names: `.cmdname { font-weight: bold; font-family: monospace, monospace; }`  
 `You can stop the integration node by using the command <span class='cmdname'>mqsistop</span>.`
+
+For a property name: `.property { font-family: monospace, monospace; }`  
+`Set the <span class='property'>Connection details</span> property.`
 
 For a parameter option: `.option { font-family: monospace, monospace; }`  
 `Set this property to <span class='option'>Whole File</span>`
@@ -86,6 +95,9 @@ For anything the user has to type in: `.userinput { font-family: monospace, mono
 
 For message text produced by the application: `.msgph { font-family: monospace, monospace; }`  
 `The following message is shown: <span class='msgph'>BIP8071I: Successful command completion</span>`
+
+For an icon label: `.icon{ font-variant: italic; }`  
+`Click the <span class='icon'>View path</span> icon.`
 
 
 ## Manual process using Harp
