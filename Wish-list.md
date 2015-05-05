@@ -66,7 +66,7 @@ The following is a list of tutorials that we feel would be valuable to have.  Th
 *    TCPIP input to drive a message flow  [Eugene] (https://github.com/ekharlamov)
 
 *    MQTT subscribe  
-    Complete by [hosie](https://github.com/hosie)  
+    Complete by [hosie](https://github.com/hosie) and [jendavidse](https://github.com/jendavidse) 
 
 *    MQTT publish  
   
